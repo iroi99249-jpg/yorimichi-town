@@ -1,0 +1,1 @@
+{"description":"よりみちタウン - 日常RP 3D Webマルチプレイ","name":"yorimichi-town","private":true,"scripts":{"start":"node server.js","test":"node test/test.js"},"version":"0.1.0"}
